@@ -18,3 +18,4 @@ This project demonstrates how to use **React Context API** for simple authentica
 1. Clone the repository
 2. npm install
 3. npm run dev
+
