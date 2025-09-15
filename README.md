@@ -1,2 +1,20 @@
-# React-Context-API-Authentication-Example
-This is a simple React authentication app using Context API and React Router, where users can sign up, log in, view a protected home page with their details, and log out; Tailwind CSS is used for styling.
+# React Context API Authentication Example
+
+This project demonstrates how to use **React Context API** for simple authentication across multiple pages.
+
+## 📌 Features
+- Sign Up page → enter credentials (name, email, password).
+- Login page → check credentials against stored user.
+- Home page → displays user info when logged in.
+- Logout button → clears state and returns to guest mode.
+
+## 🛠️ Tech Stack
+- React (Vite or CRA)
+- Context API
+- Tailwind CSS (optional for styling)
+
+## 🚀 Getting Started
+
+1. Clone the repository
+2. npm install
+3. npm run dev
